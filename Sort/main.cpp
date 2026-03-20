@@ -1,5 +1,5 @@
 #include <bits/stdc++.h>
-
+#include "alg.h"
 using namespace std;
 using ll = long long;
 
