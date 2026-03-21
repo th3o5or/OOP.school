@@ -1,12 +1,12 @@
 #include <bits/stdc++.h>
 #include "alg.h"
+#include "test.h"
 using namespace std;
 using ll = long long;
 
 int main()
 {
-    int *v = new int[1000];
-    menu(v);
-    delete[] v;
+    myTests();
+    menu();
     return 0;
 }

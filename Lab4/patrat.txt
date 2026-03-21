@@ -1,0 +1,61 @@
+#include <bits/stdc++.h>
+#include "patrat.h"
+using namespace std;
+
+class Patrat
+
+{
+private:
+    double latura;
+
+public:
+    Patrat()
+    {
+        latura = 0;
+        cout << "Patratul a fost creat cu latura: " << 0 << endl;
+    }
+    Patrat(double valoareLatura)
+    {
+        latura = valoareLatura;
+        cout << "Patratul a fost creat cu latura: " << latura << endl;
+    }
+    Patrat(const Patrat &altPatrat)
+    {
+        this->latura = altPatrat.latura;
+        cout << "Patratul a fost creat prin COPIERE cu latura " << latura << endl;
+    }
+    Patrat &operator=(const Patrat &altPatrat)
+    {
+        if (this != &altPatrat)
+        {
+            this->latura = altPatrat.latura;
+            cout << "Operatorul de ATRIBUIRE a fost apelat. Noua latura: " << latura << endl;
+        }
+        return *this;
+    }
+    bool operator==(const Patrat &altPatrat) const
+    {
+        return this->latura == altPatrat.latura;
+    }
+    ~Patrat()
+    {
+        cout << "Patratul a fost sters" << endl;
+    }
+    void setLatura(double valoareNoua)
+    {
+        cout << "Latura a fost modificata de la " << latura << " la " << valoareNoua << endl;
+        latura = valoareNoua;
+    }
+    double getLatura()
+    {
+        return latura;
+    }
+    double getAria()
+    {
+        return latura * latura;
+    }
+    double getPerimetru()
+    {
+        return latura * 4;
+    }
+};
